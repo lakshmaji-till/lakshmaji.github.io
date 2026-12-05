@@ -519,12 +519,180 @@
                   <h3>Professional Experience</h3>
                   <div class="company">
                     <div class="chip">
+                      <img src="assets/images/oolio.jpeg" alt="oolio">
+                      Oolio | Tillpos Technologies Private Limited.
+                    </div>
+                    <div class="designation">
+                      <h6>Senior Software Engineer,</h6>
+                      <div class="">Jul 2025 - Present </div>
+                    </div>
+                    <ul class="collection" style="border:none;">
+                      <li class="collection-item avatar">
+                        <div class="custom-content-wrapper">
+                          <h6>Giftcards <span
+                              class="contact_items_ananth medium-font-weight">[Domain Owner &amp; Product Engineer &middot; Team size: 2]</span>
+                          </h6>
+                        </div>
+                        <ul class="collection job-summary" style="border:none;">
+                          <li class="collection-item">
+                            Own the Giftcards domain end to end, from product direction and specs to delivery. Built an API-first digital gift card platform (issue, sell, redeem, balance) with a Go backend, React admin and storefront, and OpenAPI-generated TypeScript and Kotlin SDKs.
+                          </li>
+                          <li class="collection-item">
+                            Designed Apple Wallet and Google Wallet passes with live balance and expiry updates, device registration, and token reuse to stop token sprawl.
+                          </li>
+                          <li class="collection-item">
+                            Built the physical card pipeline: CSV/XLSX inventory import, lost and damaged card handling, and a background worker that renders print-ready barcode PDFs to S3.
+                          </li>
+                          <li class="collection-item">
+                            Improved event reliability with an outbox-style record of failed NATS publishes and a retry worker.
+                          </li>
+                          <li class="collection-item">
+                            Manage the Giftcards DevOps pipeline: CloudFront and S3 CDN, KMS-encrypted Postgres (CNPG) backups, least-privilege IAM deploy roles and production release workflows. Added SSO with org-level permissions, Svix-verified webhooks, Sentry and OpenTelemetry.
+                          </li>
+                          <li class="collection-item">
+                            Automated end-to-end testing with Playwright across the admin console, storefront and POS redeem flows (card import, printing, sale, partial redeem, cancel and reactivate), running in CI against deployed environments.
+                          </li>
+                        </ul>
+                        <div class="projects-list">
+                          <a class="button-56" href="https://www.oolio.com/" target="_blank">
+                            Giftcards
+                          </a>
+                        </div>
+                      </li>
+                      <li class="collection-item avatar">
+                        <div class="custom-content-wrapper">
+                          <h6>O.R.B.I.T <span
+                              class="contact_items_ananth medium-font-weight">[Domain Owner &amp; Product Engineer &middot; Team size: 1]</span>
+                          </h6>
+                        </div>
+                        <ul class="collection job-summary" style="border:none;">
+                          <li class="collection-item">
+                            Built O.R.B.I.T (Over-the-air React Bundle Injection Tool) solo. Turned the open-source Hot Updater into Oolio's internal over-the-air (OTA) release platform, with a management console, blue/green promotion and device heartbeat telemetry.
+                          </li>
+                          <li class="collection-item">
+                            Shipped a signed and notarized macOS/Windows desktop app (Wails, Go) with verified self-updates, rollback when an update fails, and secrets kept in Infisical and the OS keychain.
+                          </li>
+                          <li class="collection-item">
+                            Wrote a Go OTA client SDK for Windows POS tills: signature checks, atomic state saves and automatic rollback after a crash.
+                          </li>
+                          <li class="collection-item">
+                            Built Order Replay, which replays a POS order on one timeline across devices, backend logs and payments to speed up incident debugging.
+                          </li>
+                        </ul>
+                        <div class="projects-list">
+                          <a class="button-56" href="https://www.oolio.com/" target="_blank">
+                            O.R.B.I.T
+                          </a>
+                        </div>
+                      </li>
+                      <li class="collection-item avatar">
+                        <div class="custom-content-wrapper">
+                          <h6>POS Payments <span
+                              class="contact_items_ananth medium-font-weight">[Payments domain &middot; Team size: 3]</span>
+                          </h6>
+                        </div>
+                        <ul class="collection job-summary" style="border:none;">
+                          <li class="collection-item">
+                            Moved integrated card payments onto the business-scoped Pay v1 API using machine-to-machine (M2M) tokens, covering shift reports and Tap on Glass checks, and wrote design specs comparing verification options.
+                          </li>
+                          <li class="collection-item">
+                            Designed a storeTerminals GraphQL query that merges Adyen and Pay terminal sources behind a feature flag, with pagination, timeouts and safe error mapping.
+                          </li>
+                          <li class="collection-item">
+                            Built the Connect Terminal flow with terminal IP checks with Adyen and an audit log for each terminal settings action.
+                          </li>
+                          <li class="collection-item">
+                            Fixed payment correctness issues: payment config being wiped on venue resync, Adyen UK refund merchant codes, and split-payment guards for Tap to Pay.
+                          </li>
+                          <li class="collection-item">
+                            Brought OTA updates to the POS (RSA-signed bundles, rollback-aware update banners, desktop auto-update) and added performance tooling: a memlab memory-leak harness and live FPS, CPU and memory stats.
+                          </li>
+                        </ul>
+                        <div class="projects-list">
+                          <a class="button-56" href="https://www.oolio.com/" target="_blank">
+                            POS app
+                          </a>
+                        </div>
+                      </li>
+                      <li class="collection-item avatar">
+                        <div class="custom-content-wrapper">
+                          <h6>ORB <span
+                              class="contact_items_ananth medium-font-weight">[Built from scratch &middot; Team size: 3]</span>
+                          </h6>
+                        </div>
+                        <ul class="collection job-summary" style="border:none;">
+                          <li class="collection-item">
+                            Built the ORB order-status display app from scratch for web, iOS and Android.
+                          </li>
+                          <li class="collection-item">
+                            Built device pairing with device-code sign-in, handling expired codes and tokens and unpairing.
+                          </li>
+                          <li class="collection-item">
+                            Set up CI/CD with S3 preview deploys and signed iOS and Android builds, and cut the bundle size from 2.06 MB to 1.63 MB.
+                          </li>
+                        </ul>
+                        <div class="projects-list">
+                          <a class="button-56" href="https://www.oolio.com/" target="_blank">
+                            ORB
+                          </a>
+                        </div>
+                      </li>
+                      <li class="collection-item avatar">
+                        <div class="custom-content-wrapper">
+                          <h6>Online Store <span
+                              class="contact_items_ananth medium-font-weight">[Performance &middot; Next.js, Remix, CloudFront]</span>
+                          </h6>
+                        </div>
+                        <ul class="collection job-summary" style="border:none;">
+                          <li class="collection-item">
+                            Cut the online store bundle from 23.61 MB to 9.49 MB, along with smaller checkout (2.47 MB to 2.1 MB) and delivery (2.27 MB to 1.66 MB) bundles.
+                          </li>
+                          <li class="collection-item">
+                            Moved JS bundles to CloudFront and S3 with a separate CDN deploy pipeline.
+                          </li>
+                          <li class="collection-item">
+                            Upgraded the Adyen checkout, added Sentry, lazy-loaded modals and made menu display iframes configurable.
+                          </li>
+                        </ul>
+                        <div class="projects-list">
+                          <a class="button-56" href="https://www.oolio.com/" target="_blank">
+                            Online store
+                          </a>
+                        </div>
+                      </li>
+                      <li class="collection-item avatar">
+                        <div class="custom-content-wrapper">
+                          <h6>Accounts <span
+                              class="contact_items_ananth medium-font-weight">[Oolio SSO &middot; Team size: 3]</span>
+                          </h6>
+                        </div>
+                        <ul class="collection job-summary" style="border:none;">
+                          <li class="collection-item">
+                            Built role management: role list and details, copy from role, permission search and server-side pagination.
+                          </li>
+                          <li class="collection-item">
+                            Built user management: invites, pending users, resend or remove, and role and location assignment.
+                          </li>
+                          <li class="collection-item">
+                            Designed and shipped gift card permissions as Authzed schema, starting from a written spec.
+                          </li>
+                        </ul>
+                        <div class="projects-list">
+                          <a class="button-56" href="https://www.oolio.com/" target="_blank">
+                            Oolio SSO
+                          </a>
+                        </div>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="company">
+                    <div class="chip">
                       <img src="assets/images/everestengineering.jpeg" alt="webileapps">
                       Everest Engineering | Binary Flakes Software Private Limited.
                     </div>
                     <div class="designation">
                       <h6>Senior Software Craftsperson,</h6>
-                      <div class="">Feb 2023 - Present </div>
+                      <div class="">Feb 2023 - Jul 2025 </div>
                     </div>
                     <ul class="collection" style="border:none;">
                       <li class="collection-item avatar">
