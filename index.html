@@ -530,18 +530,21 @@
                       <li class="collection-item avatar">
                         <div class="custom-content-wrapper">
                           <h6>Giftcards <span
-                              class="contact_items_ananth medium-font-weight">[Domain Owner &amp; Product Engineer &middot; Team size: 2]</span>
+                              class="contact_items_ananth medium-font-weight">[Domain Owner &amp; Product Engineer]</span>
                           </h6>
                         </div>
                         <ul class="collection job-summary" style="border:none;">
                           <li class="collection-item">
+                            Team size: 2
+                          </li>
+                          <li class="collection-item">
                             Own the Giftcards domain end to end, from product direction and specs to delivery. Built an API-first digital gift card platform (issue, sell, redeem, balance) with a Go backend, React admin and storefront, and OpenAPI-generated TypeScript and Kotlin SDKs.
                           </li>
                           <li class="collection-item">
-                            Designed Apple Wallet and Google Wallet passes with live balance and expiry updates, device registration, and token reuse to stop token sprawl.
+                            Designed Apple Wallet and Google Wallet passes with live balance and expiry updates and device registration. Reusing wallet tokens cut token writes by over 83% (from 6+ per order to 1 per gift card), and passes now return 304 Not Modified instead of re-sending about 4 MB when nothing has changed.
                           </li>
                           <li class="collection-item">
-                            Built the physical card pipeline: CSV/XLSX inventory import, lost and damaged card handling, and a background worker that renders print-ready barcode PDFs to S3.
+                            Built the physical card pipeline: CSV/XLSX inventory import (a 3,624-row CSV imports in 12.5 s), lost and damaged card handling, and a background worker that renders print-ready barcode PDFs to S3.
                           </li>
                           <li class="collection-item">
                             Improved event reliability with an outbox-style record of failed NATS publishes and a retry worker.
@@ -562,10 +565,13 @@
                       <li class="collection-item avatar">
                         <div class="custom-content-wrapper">
                           <h6>O.R.B.I.T <span
-                              class="contact_items_ananth medium-font-weight">[Domain Owner &amp; Product Engineer &middot; Team size: 1]</span>
+                              class="contact_items_ananth medium-font-weight">[Domain Owner &amp; Product Engineer]</span>
                           </h6>
                         </div>
                         <ul class="collection job-summary" style="border:none;">
+                          <li class="collection-item">
+                            Team size: 1
+                          </li>
                           <li class="collection-item">
                             Built O.R.B.I.T (Over-the-air React Bundle Injection Tool) solo. Turned the open-source Hot Updater into Oolio's internal over-the-air (OTA) release platform, with a management console, blue/green promotion and device heartbeat telemetry.
                           </li>
@@ -588,10 +594,13 @@
                       <li class="collection-item avatar">
                         <div class="custom-content-wrapper">
                           <h6>POS Payments <span
-                              class="contact_items_ananth medium-font-weight">[Payments domain &middot; Team size: 3]</span>
+                              class="contact_items_ananth medium-font-weight">[Payments domain]</span>
                           </h6>
                         </div>
                         <ul class="collection job-summary" style="border:none;">
+                          <li class="collection-item">
+                            Team size: 3
+                          </li>
                           <li class="collection-item">
                             Moved integrated card payments onto the business-scoped Pay v1 API using machine-to-machine (M2M) tokens, covering shift reports and Tap on Glass checks, and wrote design specs comparing verification options.
                           </li>
@@ -617,10 +626,13 @@
                       <li class="collection-item avatar">
                         <div class="custom-content-wrapper">
                           <h6>ORB <span
-                              class="contact_items_ananth medium-font-weight">[Built from scratch &middot; Team size: 3]</span>
+                              class="contact_items_ananth medium-font-weight">[Built from scratch]</span>
                           </h6>
                         </div>
                         <ul class="collection job-summary" style="border:none;">
+                          <li class="collection-item">
+                            Team size: 3
+                          </li>
                           <li class="collection-item">
                             Built the ORB order-status display app from scratch for web, iOS and Android.
                           </li>
@@ -640,15 +652,21 @@
                       <li class="collection-item avatar">
                         <div class="custom-content-wrapper">
                           <h6>Online Store <span
-                              class="contact_items_ananth medium-font-weight">[Performance &middot; Next.js, Remix, CloudFront]</span>
+                              class="contact_items_ananth medium-font-weight">[Performance optimisation]</span>
                           </h6>
                         </div>
                         <ul class="collection job-summary" style="border:none;">
                           <li class="collection-item">
-                            Cut the online store bundle from 23.61 MB to 9.49 MB, along with smaller checkout (2.47 MB to 2.1 MB) and delivery (2.27 MB to 1.66 MB) bundles.
+                            Team size: 1
                           </li>
                           <li class="collection-item">
-                            Moved JS bundles to CloudFront and S3 with a separate CDN deploy pipeline.
+                            Drove the online ordering performance work solo, taking the online store from a 36.47 s to an 8.26 s finish time. Measured on the same store page with caching off: load event 3.50 s to 1.23 s, DOMContentLoaded 549 ms to 375 ms, data transferred 55.7 MB to 12.7 MB and requests 85 to 63.
+                          </li>
+                          <li class="collection-item">
+                            Cut the online store client bundle from 23.61 MB to 9.49 MB by adding bundle analyzers, replacing barrel imports with deep imports, switching TypeScript to bundler module resolution and removing a duplicate date library. The same fixes shrank checkout from 2.47 MB to 2.1 MB and delivery from 2.27 MB to 1.66 MB.
+                          </li>
+                          <li class="collection-item">
+                            Moved JS and CSS bundles to CloudFront and S3: on a first visit assets load 2&ndash;4&times; faster (per-file time down 68%, 10% fewer bytes with Brotli), and the pods no longer serve about 2 MB of static files per new visitor.
                           </li>
                           <li class="collection-item">
                             Upgraded the Adyen checkout, added Sentry, lazy-loaded modals and made menu display iframes configurable.
@@ -658,15 +676,50 @@
                           <a class="button-56" href="https://www.oolio.com/" target="_blank">
                             Online store
                           </a>
+                          <a class="button-56" href="https://lakshmaji.medium.com/from-36-seconds-to-8-how-we-made-our-online-store-fast-38ee59b67f3c" target="_blank">
+                            From 36 seconds to 8 <span class="text-xs highlighter">(blog post)</span>
+                          </a>
+                        </div>
+                      </li>
+                      <li class="collection-item avatar">
+                        <div class="custom-content-wrapper">
+                          <h6>Design System <span
+                              class="contact_items_ananth medium-font-weight">[Component library optimisation]</span>
+                          </h6>
+                        </div>
+                        <ul class="collection job-summary" style="border:none;">
+                          <li class="collection-item">
+                            Team size: 1
+                          </li>
+                          <li class="collection-item">
+                            Optimised Oolio&apos;s React component library for every app that uses it: replaced barrel exports with per-component exports so apps only bundle what they import, and switched date-fns imports to work with Next.js import transforms.
+                          </li>
+                          <li class="collection-item">
+                            Shrank bundles across consumer apps: online ordering client 18.61 MB to 9.22 MB, online settings 481.6 KB to 176.9 KB, delivery 1.89 MB to 1.49 MB and ORB 2.06 MB to 1.63 MB.
+                          </li>
+                          <li class="collection-item">
+                            Wrote the 0.x to 1.x migration guide and rolled the upgrade out across the ordering, accounts and giftcards apps.
+                          </li>
+                          <li class="collection-item">
+                            Set up snapshot and beta release pipelines for dev patches, and added DataGrid and Tree component features.
+                          </li>
+                        </ul>
+                        <div class="projects-list">
+                          <a class="button-56" href="https://www.oolio.com/" target="_blank">
+                            Design System
+                          </a>
                         </div>
                       </li>
                       <li class="collection-item avatar">
                         <div class="custom-content-wrapper">
                           <h6>Accounts <span
-                              class="contact_items_ananth medium-font-weight">[Oolio SSO &middot; Team size: 3]</span>
+                              class="contact_items_ananth medium-font-weight">[Oolio SSO]</span>
                           </h6>
                         </div>
                         <ul class="collection job-summary" style="border:none;">
+                          <li class="collection-item">
+                            Team size: 3
+                          </li>
                           <li class="collection-item">
                             Built role management: role list and details, copy from role, permission search and server-side pagination.
                           </li>
