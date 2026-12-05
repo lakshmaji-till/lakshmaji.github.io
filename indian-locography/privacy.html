@@ -10,6 +10,7 @@
       h2 { font-size: 1.2em; margin-top: 1.6em; }
       .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 8px; }
       .shots img { width: 100%; border-radius: 6px; }
+      table { border-collapse: collapse; width: 100%; } td, th { border: 1px solid #ccc; padding: .4rem .6rem; text-align: left; vertical-align: top; }
     </style>
 </head>
 <body>
@@ -24,27 +25,51 @@
 
 <h2>The short version</h2>
 <ul>
-  <li>The game collects no personal data. It has no accounts, no ads, no analytics and no in-app purchases.</li>
-  <li>It plays fully offline and sends nothing from your device to us or to anyone else.</li>
-  <li>Your settings and progress stay on your device.</li>
+  <li>You play without an account. Your settings and progress stay on your device.</li>
+  <li>The game is free. It shows optional rewarded ads and, now and then, a full-screen ad between journeys (Google AdMob).
+    Google AdMob collects some data to show and measure these ads (below).</li>
+  <li>There are no in-app purchases.</li>
+  <li>We never sell your data, and the game never asks for your location, contacts, camera, microphone, photos or phone number.</li>
 </ul>
 
-<h2>What stays on your device</h2>
-<p>The game saves your settings (graphics, sound, controls, the UI style) and your progress (credits, the train
-and route you chose) in its own storage on your device. Nobody else can see them, us included. They are removed
+<h2>What is collected, and why</h2>
+<table>
+  <tr><th>Data</th><th>When</th><th>Why</th><th>Kept by</th></tr>
+  <tr><td>Settings (graphics, sound, controls, the UI style) and progress (credits, the train and route you chose)</td><td>Always</td><td>Saving your game</td><td>Your device only</td></tr>
+  <tr><td>Advertising ID, IP address, device and app information, ad interactions</td><td>When an ad is loaded or shown</td><td>Showing ads, measuring them, preventing fraud</td><td>Google AdMob</td></tr>
+  <tr><td>Crash and performance reports: device model, Android version, where the game crashed</td><td>Only if you allowed them in your Android settings</td><td>Finding and fixing bugs</td><td>Google Play</td></tr>
+</table>
+<p>We do not run any servers for the game, and we receive no personal data ourselves. Your settings and progress are removed
 when you uninstall the game or clear its data (Android Settings → Apps → Indian Locography → Storage → Clear data).</p>
 
-<h2>Permissions</h2>
-<p>The game does not ask for your location, contacts, camera, microphone, photos or phone number.</p>
+<h2>Ads and consent</h2>
+<ul>
+  <li><b>Rewarded ads</b> play only when you choose one: when your credits run out, tap "Watch an ad: +50 credits".</li>
+  <li><b>Full-screen ads</b> appear only after a journey has arrived, on the way back to the home screen. Never while you are
+    driving, never in the first 5 minutes of a session, and at most one every 5 minutes.</li>
+  <li>There are no banner ads.</li>
+</ul>
+<p>In the European Economic Area, the UK, Switzerland and places with similar laws, the game shows Google's consent form before
+any ads, so you can choose whether ads may be personalised. To change your choice later, use <b>Privacy options</b> on the
+game's Settings page, or clear the game's data and the form appears again. You can reset or delete your Advertising ID in your
+Android settings (Settings → Google → Ads, or Settings → Privacy → Ads). See
+<a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.</p>
 
-<h2>Google Play</h2>
-<p>When you download the game, Google Play handles the download and any crash or performance reports you have
-allowed in your Android settings, under
-<a href="https://policies.google.com/privacy">Google's privacy policy</a>. We see such reports only in anonymous
-form (device model, Android version, where the game crashed), and use them only to fix bugs.</p>
+<h2>Third parties</h2>
+<p>Data is shared only with the services that run the game, each under its own privacy policy:</p>
+<ul>
+  <li>Google AdMob: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
+  <li>Google Play (download, updates and crash reports): <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
+</ul>
+<p>These services may process data outside your country, including in the United States.</p>
 
 <h2>Children</h2>
-<p>The game is suitable for all ages. Since it collects no personal data, it collects none from children.</p>
+<p>The game is meant for players aged 13 and over. We do not knowingly collect personal data from children under 13.</p>
+
+<h2>Your rights</h2>
+<p>Depending on where you live (for example under the GDPR or India's DPDP Act), you may ask to see, correct or delete
+your data, or object to its use. We hold no personal data ourselves; for data held by Google, use the controls above or
+<a href="https://myaccount.google.com/data-and-privacy">Google's privacy tools</a>, or contact us below.</p>
 
 <h2>Not affiliated</h2>
 <p>Indian Locography is an independent game. It is not affiliated with, endorsed by or sponsored by Indian Railways, the
@@ -59,7 +84,8 @@ Info or send them anything about you. For live train tracking, train schedules o
 <a href="https://indiarailinfo.com">https://indiarailinfo.com</a>.</p>
 <h3>Map and elevation data</h3>
 <p>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, available under the
-<a href="https://opendatacommons.org/licenses/odbl/">Open Database License (ODbL)</a>.</p>
+<a href="https://opendatacommons.org/licenses/odbl/">Open Database License (ODbL)</a>; map tiles ©
+<a href="https://openmaptiles.org/">OpenMapTiles</a>.</p>
 <p>Elevation data from <a href="https://registry.opendata.aws/terrain-tiles/">Terrain Tiles</a> (Mapzen, with data from
 SRTM / NASA, GMTED2010 / USGS and ETOPO1 / NOAA; <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">attribution</a>)
 and SRTM 90 m via <a href="https://www.opentopodata.org/">OpenTopoData</a>.</p>
@@ -69,8 +95,8 @@ of Epic Games, Inc. in the United States of America and elsewhere. Unreal® Engi
 reserved. The engine is built into the game; the game sends nothing to Epic Games.</p>
 
 <h2>Changes</h2>
-<p>If the game ever adds a feature that collects data (for example online leaderboards), we will update this policy
-first and change the date at the top.</p>
+<p>If the game adds a feature that collects data or money (for example in-app purchases or online leaderboards), we will
+update this policy first and change the date at the top.</p>
 
 <h2>Contact</h2>
 <p>Lakshmaji · <a href="https://github.com/lakshmaji/lakshmaji.github.io/issues">open an issue on GitHub</a> (don't post your email or other personal details there).</p>
