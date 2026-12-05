@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yaali's Island Quest | Delete your account</title>
+<style>
+      body { max-width: 720px; margin: 0 auto; padding: 24px; font-family: sans-serif; line-height: 1.6; color: #222; }
+      h1 { font-size: 1.6em; }
+      h2 { font-size: 1.2em; margin-top: 1.6em; }
+      .steps li { margin-bottom: .3em; }
+    </style>
+<style>table { border-collapse: collapse; width: 100%; } td, th { border: 1px solid #ccc; padding: .4rem .6rem; text-align: left; vertical-align: top; }</style>
+</head>
+<body>
+<h1>Delete your Yaali's Island Quest account</h1>
+<p>This page is for the game <b>Yaali's Island Quest</b> (package <code>com.yioiq.yaali</code>) on Google Play,
+made by <b>Lakshmaji</b>. It explains how to delete your game account and the data that goes with it.</p>
+
+<h2>Option 1: in the game (instant)</h2>
+<ol class="steps">
+  <li>Open Yaali's Island Quest.</li>
+  <li>Tap <b>Settings</b> (on the world map, or the pause menu in a level).</li>
+  <li>On the <b>Game</b> tab, tap <b>Delete account</b>.</li>
+  <li>Read what will be deleted and tap <b>Delete</b>.</li>
+</ol>
+<p>Your account and its data are deleted right away. If you signed in with an email address or with Google more than
+5 minutes ago, the game asks you to sign in again first, to make sure it's you. Then tap <b>Delete</b> again.
+This works for players who never signed in too (the game's automatic anonymous account).</p>
+
+<h2>Option 2: without the game</h2>
+<p>If you no longer have the game installed, or can't open it:</p>
+<ol class="steps">
+  <li><a href="https://github.com/lakshmaji/lakshmaji.github.io/issues/new?title=Delete%20my%20Yaali%20account">Open a GitHub issue titled "Delete my Yaali account"</a>.</li>
+  <li>Write your <b>player name</b> (the name shown on the leaderboard). Do not post your email address or other personal details there.</li>
+  <li>We delete your account and its data within <b>30 days</b> and reply on the issue when it's done.</li>
+</ol>
+
+<h2>What is deleted</h2>
+<table>
+  <tr><th>Data</th><th>Where it's kept</th></tr>
+  <tr><td>Your account: its account ID and, if you signed in, your email address and Google account ID (an email account's password, stored hashed, too)</td><td>Google Firebase Authentication</td></tr>
+  <tr><td>Your player name</td><td>Google Cloud Firestore</td></tr>
+  <tr><td>Your leaderboard entry: player name, country and total score</td><td>Google Cloud Firestore</td></tr>
+  <tr><td>Your cloud save: the copy of your game progress</td><td>Google Cloud Firestore</td></tr>
+</table>
+<p>These are deleted for good: right away from the game, or within 30 days of a request on GitHub.</p>
+
+<h2>What is kept, and for how long</h2>
+<table>
+  <tr><th>Data</th><th>How long</th></tr>
+  <tr><td>Crash and error reports (stack traces, device model, OS and app version, a random installation ID). They aren't linked to your account.</td><td>Deleted automatically within 90 days (Firebase Crashlytics, Sentry)</td></tr>
+  <tr><td>Ad data held by Google AdMob (advertising ID, ad interactions)</td><td>Under <a href="https://policies.google.com/privacy">Google's privacy policy</a>. You can reset or delete your advertising ID in Android Settings → Google → Ads</td></tr>
+  <tr><td>Game progress and settings on your device</td><td>Until you uninstall the game or clear its data (Android Settings → Apps → Yaali → Storage → Clear data)</td></tr>
+</table>
+
+<p>More about the data the game collects: <a href="privacy.html">Privacy Policy</a>.</p>
+</body>
+</html>
