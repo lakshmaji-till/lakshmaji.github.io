@@ -1,0 +1,1752 @@
+[
+{
+"from": "BAHL",
+"to": "QG",
+"kind": "tunnel",
+"fraction_along_leg": 0.353,
+"length_km": 4.861
+},
+{
+"from": "BAHL",
+"to": "QG",
+"kind": "tunnel",
+"fraction_along_leg": 0.6832,
+"length_km": 6.646
+},
+{
+"from": "BAHL",
+"to": "SGDN",
+"kind": "tunnel",
+"fraction_along_leg": 0.0528,
+"length_km": 0.791
+},
+{
+"from": "BAHL",
+"to": "SGDN",
+"kind": "tunnel",
+"fraction_along_leg": 0.088,
+"length_km": 2.502
+},
+{
+"from": "BAHL",
+"to": "SGDN",
+"kind": "tunnel",
+"fraction_along_leg": 0.1759,
+"length_km": 7.777
+},
+{
+"from": "BAHL",
+"to": "SGDN",
+"kind": "tunnel",
+"fraction_along_leg": 0.2954,
+"length_km": 2.349
+},
+{
+"from": "BAHL",
+"to": "SGDN",
+"kind": "tunnel",
+"fraction_along_leg": 0.3542,
+"length_km": 1.129
+},
+{
+"from": "BAHL",
+"to": "SGDN",
+"kind": "tunnel",
+"fraction_along_leg": 0.3759,
+"length_km": 3.134
+},
+{
+"from": "BAHL",
+"to": "SGDN",
+"kind": "tunnel",
+"fraction_along_leg": 0.4854,
+"length_km": 6.508
+},
+{
+"from": "BAHL",
+"to": "SGDN",
+"kind": "tunnel",
+"fraction_along_leg": 0.5671,
+"length_km": 2.958
+},
+{
+"from": "BAHL",
+"to": "SGDN",
+"kind": "bridge",
+"fraction_along_leg": 0.5917,
+"length_km": 0.381
+},
+{
+"from": "BAHL",
+"to": "SGDN",
+"kind": "bridge",
+"fraction_along_leg": 0.6119,
+"length_km": 0.215
+},
+{
+"from": "BAHL",
+"to": "SGDN",
+"kind": "tunnel",
+"fraction_along_leg": 0.675,
+"length_km": 2.684
+},
+{
+"from": "BAHL",
+"to": "SGDN",
+"kind": "tunnel",
+"fraction_along_leg": 0.6831,
+"length_km": 1.407
+},
+{
+"from": "BAHL",
+"to": "SGDN",
+"kind": "tunnel",
+"fraction_along_leg": 0.6909,
+"length_km": 2.831
+},
+{
+"from": "BAHL",
+"to": "SGDN",
+"kind": "tunnel",
+"fraction_along_leg": 0.7462,
+"length_km": 3.48
+},
+{
+"from": "BAHL",
+"to": "SGDN",
+"kind": "tunnel",
+"fraction_along_leg": 0.8357,
+"length_km": 2.25
+},
+{
+"from": "BAHL",
+"to": "SGDN",
+"kind": "tunnel",
+"fraction_along_leg": 0.8659,
+"length_km": 0.75
+},
+{
+"from": "BAHL",
+"to": "SGDN",
+"kind": "bridge",
+"fraction_along_leg": 0.8768,
+"length_km": 0.25
+},
+{
+"from": "BAHL",
+"to": "SGDN",
+"kind": "tunnel",
+"fraction_along_leg": 0.8961,
+"length_km": 1.625
+},
+{
+"from": "BAHL",
+"to": "SGDN",
+"kind": "bridge",
+"fraction_along_leg": 0.9185,
+"length_km": 0.312
+},
+{
+"from": "DHNE",
+"to": "NDL",
+"kind": "bridge",
+"fraction_along_leg": 0.9568,
+"length_km": 0.266
+},
+{
+"from": "GID",
+"to": "NDL",
+"kind": "tunnel",
+"fraction_along_leg": 0.3483,
+"length_km": 0.589
+},
+{
+"from": "GID",
+"to": "NDL",
+"kind": "tunnel",
+"fraction_along_leg": 0.3668,
+"length_km": 1.048
+},
+{
+"from": "HAS",
+"to": "SBHR",
+"kind": "bridge",
+"fraction_along_leg": 0.1296,
+"length_km": 0.103
+},
+{
+"from": "HAS",
+"to": "SBHR",
+"kind": "bridge",
+"fraction_along_leg": 0.4136,
+"length_km": 0.178
+},
+{
+"from": "HAS",
+"to": "SBHR",
+"kind": "bridge",
+"fraction_along_leg": 0.5014,
+"length_km": 0.344
+},
+{
+"from": "HAS",
+"to": "SBHR",
+"kind": "bridge",
+"fraction_along_leg": 0.6392,
+"length_km": 0.095
+},
+{
+"from": "HAS",
+"to": "SBHR",
+"kind": "tunnel",
+"fraction_along_leg": 0.6808,
+"length_km": 0.399
+},
+{
+"from": "HAS",
+"to": "SBHR",
+"kind": "tunnel",
+"fraction_along_leg": 0.7102,
+"length_km": 0.274
+},
+{
+"from": "HAS",
+"to": "SBHR",
+"kind": "bridge",
+"fraction_along_leg": 0.7329,
+"length_km": 0.109
+},
+{
+"from": "HAS",
+"to": "SBHR",
+"kind": "tunnel",
+"fraction_along_leg": 0.7336,
+"length_km": 1.311
+},
+{
+"from": "HAS",
+"to": "SBHR",
+"kind": "tunnel",
+"fraction_along_leg": 0.7401,
+"length_km": 0.455
+},
+{
+"from": "HAS",
+"to": "SBHR",
+"kind": "tunnel",
+"fraction_along_leg": 0.742,
+"length_km": 0.494
+},
+{
+"from": "HAS",
+"to": "SBHR",
+"kind": "tunnel",
+"fraction_along_leg": 0.7683,
+"length_km": 1.037
+},
+{
+"from": "HAS",
+"to": "SBHR",
+"kind": "tunnel",
+"fraction_along_leg": 0.7947,
+"length_km": 0.662
+},
+{
+"from": "HAS",
+"to": "SBHR",
+"kind": "bridge",
+"fraction_along_leg": 0.799,
+"length_km": 0.092
+},
+{
+"from": "HAS",
+"to": "SBHR",
+"kind": "tunnel",
+"fraction_along_leg": 0.8116,
+"length_km": 0.252
+},
+{
+"from": "HAS",
+"to": "SBHR",
+"kind": "tunnel",
+"fraction_along_leg": 0.8257,
+"length_km": 0.361
+},
+{
+"from": "HAS",
+"to": "SBHR",
+"kind": "tunnel",
+"fraction_along_leg": 0.8317,
+"length_km": 0.612
+},
+{
+"from": "HAS",
+"to": "SBHR",
+"kind": "bridge",
+"fraction_along_leg": 0.8367,
+"length_km": 0.139
+},
+{
+"from": "HAS",
+"to": "SBHR",
+"kind": "tunnel",
+"fraction_along_leg": 0.8974,
+"length_km": 0.538
+},
+{
+"from": "HAS",
+"to": "SBHR",
+"kind": "bridge",
+"fraction_along_leg": 0.8994,
+"length_km": 0.092
+},
+{
+"from": "HAS",
+"to": "SBHR",
+"kind": "tunnel",
+"fraction_along_leg": 0.9,
+"length_km": 0.157
+},
+{
+"from": "HAS",
+"to": "SBHR",
+"kind": "tunnel",
+"fraction_along_leg": 0.9069,
+"length_km": 0.357
+},
+{
+"from": "HAS",
+"to": "SBHR",
+"kind": "tunnel",
+"fraction_along_leg": 0.9123,
+"length_km": 0.169
+},
+{
+"from": "HAS",
+"to": "SBHR",
+"kind": "tunnel",
+"fraction_along_leg": 0.9162,
+"length_km": 0.155
+},
+{
+"from": "HAS",
+"to": "SBHR",
+"kind": "tunnel",
+"fraction_along_leg": 0.9191,
+"length_km": 0.234
+},
+{
+"from": "HAS",
+"to": "SBHR",
+"kind": "tunnel",
+"fraction_along_leg": 0.9281,
+"length_km": 0.266
+},
+{
+"from": "MAJN",
+"to": "SBHR",
+"kind": "bridge",
+"fraction_along_leg": 0.8673,
+"length_km": 0.141
+},
+{
+"from": "MAJN",
+"to": "SBHR",
+"kind": "bridge",
+"fraction_along_leg": 0.6238,
+"length_km": 0.106
+},
+{
+"from": "MAJN",
+"to": "SBHR",
+"kind": "bridge",
+"fraction_along_leg": 0.2128,
+"length_km": 0.324
+},
+{
+"from": "RWL",
+"to": "HW",
+"kind": "tunnel",
+"fraction_along_leg": 0.8726,
+"length_km": 0.235
+},
+{
+"from": "RWL",
+"to": "HW",
+"kind": "tunnel",
+"fraction_along_leg": 0.831,
+"length_km": 0.282
+},
+{
+"from": "JAT",
+"to": "MCTM",
+"kind": "bridge",
+"fraction_along_leg": 0.0409,
+"length_km": 0.242
+},
+{
+"from": "JAT",
+"to": "MCTM",
+"kind": "tunnel",
+"fraction_along_leg": 0.0478,
+"length_km": 0.524
+},
+{
+"from": "JAT",
+"to": "MCTM",
+"kind": "tunnel",
+"fraction_along_leg": 0.1907,
+"length_km": 0.369
+},
+{
+"from": "JAT",
+"to": "MCTM",
+"kind": "bridge",
+"fraction_along_leg": 0.3002,
+"length_km": 1.287
+},
+{
+"from": "JAT",
+"to": "MCTM",
+"kind": "tunnel",
+"fraction_along_leg": 0.3373,
+"length_km": 0.831
+},
+{
+"from": "JAT",
+"to": "MCTM",
+"kind": "tunnel",
+"fraction_along_leg": 0.3633,
+"length_km": 1.507
+},
+{
+"from": "JAT",
+"to": "MCTM",
+"kind": "tunnel",
+"fraction_along_leg": 0.4426,
+"length_km": 1.664
+},
+{
+"from": "JAT",
+"to": "MCTM",
+"kind": "tunnel",
+"fraction_along_leg": 0.4765,
+"length_km": 0.873
+},
+{
+"from": "JAT",
+"to": "MCTM",
+"kind": "tunnel",
+"fraction_along_leg": 0.5223,
+"length_km": 0.357
+},
+{
+"from": "JAT",
+"to": "BHRL",
+"kind": "bridge",
+"fraction_along_leg": 0.0788,
+"length_km": 0.292
+},
+{
+"from": "JAT",
+"to": "BHRL",
+"kind": "bridge",
+"fraction_along_leg": 0.2485,
+"length_km": 0.25
+},
+{
+"from": "JAT",
+"to": "BHRL",
+"kind": "bridge",
+"fraction_along_leg": 0.2513,
+"length_km": 0.253
+},
+{
+"from": "JAT",
+"to": "BHRL",
+"kind": "bridge",
+"fraction_along_leg": 0.3044,
+"length_km": 0.801
+},
+{
+"from": "JAT",
+"to": "BHRL",
+"kind": "bridge",
+"fraction_along_leg": 0.4662,
+"length_km": 0.45
+},
+{
+"from": "JAT",
+"to": "BHRL",
+"kind": "bridge",
+"fraction_along_leg": 0.9258,
+"length_km": 0.224
+},
+{
+"from": "MAJN",
+"to": "UD",
+"kind": "bridge",
+"fraction_along_leg": 0.921,
+"length_km": 0.238
+},
+{
+"from": "BTJL",
+"to": "UD",
+"kind": "bridge",
+"fraction_along_leg": 0.9327,
+"length_km": 0.252
+},
+{
+"from": "BTJL",
+"to": "UD",
+"kind": "bridge",
+"fraction_along_leg": 0.8295,
+"length_km": 0.228
+},
+{
+"from": "BTJL",
+"to": "UD",
+"kind": "bridge",
+"fraction_along_leg": 0.5702,
+"length_km": 0.5
+},
+{
+"from": "BTJL",
+"to": "UD",
+"kind": "bridge",
+"fraction_along_leg": 0.5618,
+"length_km": 0.258
+},
+{
+"from": "BTJL",
+"to": "UD",
+"kind": "bridge",
+"fraction_along_leg": 0.4915,
+"length_km": 0.23
+},
+{
+"from": "BTJL",
+"to": "UD",
+"kind": "bridge",
+"fraction_along_leg": 0.2148,
+"length_km": 0.212
+},
+{
+"from": "BTJL",
+"to": "UD",
+"kind": "tunnel",
+"fraction_along_leg": 0.172,
+"length_km": 0.577
+},
+{
+"from": "BTJL",
+"to": "UD",
+"kind": "tunnel",
+"fraction_along_leg": 0.1594,
+"length_km": 1.602
+},
+{
+"from": "BTJL",
+"to": "KAWR",
+"kind": "tunnel",
+"fraction_along_leg": 0.331,
+"length_km": 1.583
+},
+{
+"from": "BTJL",
+"to": "KAWR",
+"kind": "tunnel",
+"fraction_along_leg": 0.3477,
+"length_km": 0.749
+},
+{
+"from": "BTJL",
+"to": "KAWR",
+"kind": "bridge",
+"fraction_along_leg": 0.5428,
+"length_km": 0.537
+},
+{
+"from": "BTJL",
+"to": "KAWR",
+"kind": "tunnel",
+"fraction_along_leg": 0.55,
+"length_km": 0.271
+},
+{
+"from": "BTJL",
+"to": "KAWR",
+"kind": "tunnel",
+"fraction_along_leg": 0.5909,
+"length_km": 0.831
+},
+{
+"from": "BTJL",
+"to": "KAWR",
+"kind": "bridge",
+"fraction_along_leg": 0.6907,
+"length_km": 0.474
+},
+{
+"from": "BTJL",
+"to": "KAWR",
+"kind": "tunnel",
+"fraction_along_leg": 0.7807,
+"length_km": 0.535
+},
+{
+"from": "BTJL",
+"to": "KAWR",
+"kind": "tunnel",
+"fraction_along_leg": 0.8848,
+"length_km": 0.359
+},
+{
+"from": "BTJL",
+"to": "KAWR",
+"kind": "tunnel",
+"fraction_along_leg": 0.9608,
+"length_km": 1.873
+},
+{
+"from": "KAWR",
+"to": "MAO",
+"kind": "tunnel",
+"fraction_along_leg": 0.2391,
+"length_km": 0.844
+},
+{
+"from": "KAWR",
+"to": "MAO",
+"kind": "tunnel",
+"fraction_along_leg": 0.3118,
+"length_km": 0.842
+},
+{
+"from": "KAWR",
+"to": "MAO",
+"kind": "bridge",
+"fraction_along_leg": 0.3697,
+"length_km": 0.212
+},
+{
+"from": "KAWR",
+"to": "MAO",
+"kind": "tunnel",
+"fraction_along_leg": 0.4791,
+"length_km": 0.411
+},
+{
+"from": "KAWR",
+"to": "MAO",
+"kind": "tunnel",
+"fraction_along_leg": 0.54,
+"length_km": 3.439
+},
+{
+"from": "KAWR",
+"to": "MAO",
+"kind": "tunnel",
+"fraction_along_leg": 0.6539,
+"length_km": 1.925
+},
+{
+"from": "KAWR",
+"to": "MAO",
+"kind": "bridge",
+"fraction_along_leg": 0.7434,
+"length_km": 0.319
+},
+{
+"from": "MAO",
+"to": "UBL",
+"kind": "bridge",
+"fraction_along_leg": 0.0611,
+"length_km": 0.111
+},
+{
+"from": "MAO",
+"to": "UBL",
+"kind": "bridge",
+"fraction_along_leg": 0.0982,
+"length_km": 0.119
+},
+{
+"from": "MAO",
+"to": "UBL",
+"kind": "bridge",
+"fraction_along_leg": 0.1336,
+"length_km": 0.157
+},
+{
+"from": "MAO",
+"to": "UBL",
+"kind": "tunnel",
+"fraction_along_leg": 0.2335,
+"length_km": 0.166
+},
+{
+"from": "MAO",
+"to": "UBL",
+"kind": "tunnel",
+"fraction_along_leg": 0.2579,
+"length_km": 0.266
+},
+{
+"from": "MAO",
+"to": "UBL",
+"kind": "tunnel",
+"fraction_along_leg": 0.2619,
+"length_km": 0.2
+},
+{
+"from": "MAO",
+"to": "UBL",
+"kind": "tunnel",
+"fraction_along_leg": 0.2782,
+"length_km": 0.314
+},
+{
+"from": "MAO",
+"to": "UBL",
+"kind": "bridge",
+"fraction_along_leg": 0.2828,
+"length_km": 0.107
+},
+{
+"from": "MAO",
+"to": "UBL",
+"kind": "bridge",
+"fraction_along_leg": 0.2845,
+"length_km": 0.111
+},
+{
+"from": "MAO",
+"to": "UBL",
+"kind": "tunnel",
+"fraction_along_leg": 0.2852,
+"length_km": 0.26
+},
+{
+"from": "MAO",
+"to": "UBL",
+"kind": "tunnel",
+"fraction_along_leg": 0.2875,
+"length_km": 0.164
+},
+{
+"from": "MAO",
+"to": "UBL",
+"kind": "tunnel",
+"fraction_along_leg": 0.3152,
+"length_km": 0.18
+},
+{
+"from": "MAO",
+"to": "UBL",
+"kind": "tunnel",
+"fraction_along_leg": 0.3188,
+"length_km": 0.426
+},
+{
+"from": "MAO",
+"to": "UBL",
+"kind": "bridge",
+"fraction_along_leg": 0.3552,
+"length_km": 0.084
+},
+{
+"from": "MCTM",
+"to": "SVDK",
+"kind": "tunnel",
+"fraction_along_leg": 0.1123,
+"length_km": 1.954
+},
+{
+"from": "MCTM",
+"to": "SVDK",
+"kind": "tunnel",
+"fraction_along_leg": 0.2211,
+"length_km": 1.598
+},
+{
+"from": "MCTM",
+"to": "SVDK",
+"kind": "tunnel",
+"fraction_along_leg": 0.4715,
+"length_km": 2.563
+},
+{
+"from": "MCTM",
+"to": "SVDK",
+"kind": "tunnel",
+"fraction_along_leg": 0.5774,
+"length_km": 0.86
+},
+{
+"from": "MCTM",
+"to": "SVDK",
+"kind": "tunnel",
+"fraction_along_leg": 0.613,
+"length_km": 0.554
+},
+{
+"from": "MCTM",
+"to": "SVDK",
+"kind": "tunnel",
+"fraction_along_leg": 0.6891,
+"length_km": 1.061
+},
+{
+"from": "MCTM",
+"to": "SVDK",
+"kind": "tunnel",
+"fraction_along_leg": 0.7266,
+"length_km": 0.241
+},
+{
+"from": "MCTM",
+"to": "SVDK",
+"kind": "tunnel",
+"fraction_along_leg": 0.7837,
+"length_km": 0.315
+},
+{
+"from": "MCTM",
+"to": "SVDK",
+"kind": "bridge",
+"fraction_along_leg": 0.7969,
+"length_km": 0.325
+},
+{
+"from": "MCTM",
+"to": "SVDK",
+"kind": "bridge",
+"fraction_along_leg": 0.909,
+"length_km": 0.553
+},
+{
+"from": "MCTM",
+"to": "SVDK",
+"kind": "tunnel",
+"fraction_along_leg": 0.9446,
+"length_km": 0.507
+},
+{
+"from": "MCTM",
+"to": "SVDK",
+"kind": "bridge",
+"fraction_along_leg": 0.9639,
+"length_km": 0.237
+},
+{
+"from": "QG",
+"to": "SINA",
+"kind": "bridge",
+"fraction_along_leg": 0.116,
+"length_km": 0.255
+},
+{
+"from": "QG",
+"to": "SINA",
+"kind": "bridge",
+"fraction_along_leg": 0.1377,
+"length_km": 0.348
+},
+{
+"from": "QG",
+"to": "SINA",
+"kind": "bridge",
+"fraction_along_leg": 0.3978,
+"length_km": 0.239
+},
+{
+"from": "QG",
+"to": "SINA",
+"kind": "bridge",
+"fraction_along_leg": 0.5209,
+"length_km": 0.278
+},
+{
+"from": "SGDN",
+"to": "SVDK",
+"kind": "tunnel",
+"fraction_along_leg": 0.1046,
+"length_km": 12.75
+},
+{
+"from": "SGDN",
+"to": "SVDK",
+"kind": "tunnel",
+"fraction_along_leg": 0.2417,
+"length_km": 6.313
+},
+{
+"from": "SGDN",
+"to": "SVDK",
+"kind": "bridge",
+"fraction_along_leg": 0.2891,
+"length_km": 0.312
+},
+{
+"from": "SGDN",
+"to": "SVDK",
+"kind": "tunnel",
+"fraction_along_leg": 0.3727,
+"length_km": 11.25
+},
+{
+"from": "SGDN",
+"to": "SVDK",
+"kind": "tunnel",
+"fraction_along_leg": 0.4768,
+"length_km": 2.438
+},
+{
+"from": "SGDN",
+"to": "SVDK",
+"kind": "tunnel",
+"fraction_along_leg": 0.5018,
+"length_km": 0.938
+},
+{
+"from": "SGDN",
+"to": "SVDK",
+"kind": "tunnel",
+"fraction_along_leg": 0.517,
+"length_km": 1.062
+},
+{
+"from": "SGDN",
+"to": "SVDK",
+"kind": "tunnel",
+"fraction_along_leg": 0.5304,
+"length_km": 0.688
+},
+{
+"from": "SGDN",
+"to": "SVDK",
+"kind": "tunnel",
+"fraction_along_leg": 0.5657,
+"length_km": 4.0
+},
+{
+"from": "SGDN",
+"to": "SVDK",
+"kind": "bridge",
+"fraction_along_leg": 0.6148,
+"length_km": 2.5
+},
+{
+"from": "SGDN",
+"to": "SVDK",
+"kind": "tunnel",
+"fraction_along_leg": 0.6828,
+"length_km": 5.875
+},
+{
+"from": "SGDN",
+"to": "SVDK",
+"kind": "bridge",
+"fraction_along_leg": 0.7324,
+"length_km": 0.562
+},
+{
+"from": "SGDN",
+"to": "SVDK",
+"kind": "tunnel",
+"fraction_along_leg": 0.7654,
+"length_km": 3.438
+},
+{
+"from": "SGDN",
+"to": "SVDK",
+"kind": "bridge",
+"fraction_along_leg": 0.7971,
+"length_km": 0.5
+},
+{
+"from": "SGDN",
+"to": "SVDK",
+"kind": "tunnel",
+"fraction_along_leg": 0.8391,
+"length_km": 5.25
+},
+{
+"from": "SGDN",
+"to": "SVDK",
+"kind": "tunnel",
+"fraction_along_leg": 0.9008,
+"length_km": 3.25
+},
+{
+"from": "SGDN",
+"to": "SVDK",
+"kind": "bridge",
+"fraction_along_leg": 0.9473,
+"length_km": 0.307
+},
+{
+"from": "SGDN",
+"to": "SVDK",
+"kind": "tunnel",
+"fraction_along_leg": 0.958,
+"length_km": 1.125
+},
+{
+"from": "JL",
+"to": "KYN",
+"kind": "bridge",
+"fraction_along_leg": 0.0462,
+"length_km": 0.122
+},
+{
+"from": "JL",
+"to": "KYN",
+"kind": "bridge",
+"fraction_along_leg": 0.1065,
+"length_km": 0.219
+},
+{
+"from": "JL",
+"to": "KYN",
+"kind": "bridge",
+"fraction_along_leg": 0.1785,
+"length_km": 0.192
+},
+{
+"from": "JL",
+"to": "KYN",
+"kind": "bridge",
+"fraction_along_leg": 0.3501,
+"length_km": 0.146
+},
+{
+"from": "JL",
+"to": "KYN",
+"kind": "bridge",
+"fraction_along_leg": 0.5066,
+"length_km": 0.106
+},
+{
+"from": "JL",
+"to": "KYN",
+"kind": "bridge",
+"fraction_along_leg": 0.5442,
+"length_km": 0.166
+},
+{
+"from": "JL",
+"to": "KYN",
+"kind": "bridge",
+"fraction_along_leg": 0.5562,
+"length_km": 0.277
+},
+{
+"from": "JL",
+"to": "KYN",
+"kind": "bridge",
+"fraction_along_leg": 0.5732,
+"length_km": 0.093
+},
+{
+"from": "JL",
+"to": "KYN",
+"kind": "bridge",
+"fraction_along_leg": 0.6246,
+"length_km": 0.135
+},
+{
+"from": "JL",
+"to": "KYN",
+"kind": "bridge",
+"fraction_along_leg": 0.645,
+"length_km": 0.115
+},
+{
+"from": "JL",
+"to": "KYN",
+"kind": "bridge",
+"fraction_along_leg": 0.7869,
+"length_km": 0.195
+},
+{
+"from": "JL",
+"to": "KYN",
+"kind": "bridge",
+"fraction_along_leg": 0.7903,
+"length_km": 0.135
+},
+{
+"from": "JL",
+"to": "KYN",
+"kind": "tunnel",
+"fraction_along_leg": 0.7904,
+"length_km": 0.496
+},
+{
+"from": "JL",
+"to": "KYN",
+"kind": "tunnel",
+"fraction_along_leg": 0.7939,
+"length_km": 0.93
+},
+{
+"from": "JL",
+"to": "KYN",
+"kind": "tunnel",
+"fraction_along_leg": 0.7963,
+"length_km": 0.604
+},
+{
+"from": "JL",
+"to": "KYN",
+"kind": "tunnel",
+"fraction_along_leg": 0.8056,
+"length_km": 0.944
+},
+{
+"from": "JL",
+"to": "KYN",
+"kind": "bridge",
+"fraction_along_leg": 0.8148,
+"length_km": 0.359
+},
+{
+"from": "JL",
+"to": "KYN",
+"kind": "bridge",
+"fraction_along_leg": 0.9094,
+"length_km": 0.19
+},
+{
+"from": "JL",
+"to": "KYN",
+"kind": "bridge",
+"fraction_along_leg": 0.9311,
+"length_km": 0.143
+},
+{
+"from": "JL",
+"to": "KYN",
+"kind": "bridge",
+"fraction_along_leg": 0.9368,
+"length_km": 0.339
+},
+{
+"from": "JL",
+"to": "KYN",
+"kind": "bridge",
+"fraction_along_leg": 0.9668,
+"length_km": 0.135
+},
+{
+"from": "CHI",
+"to": "RN",
+"kind": "bridge",
+"fraction_along_leg": 0.0424,
+"length_km": 0.283
+},
+{
+"from": "CHI",
+"to": "RN",
+"kind": "tunnel",
+"fraction_along_leg": 0.1621,
+"length_km": 3.44
+},
+{
+"from": "CHI",
+"to": "RN",
+"kind": "tunnel",
+"fraction_along_leg": 0.2806,
+"length_km": 0.895
+},
+{
+"from": "CHI",
+"to": "RN",
+"kind": "bridge",
+"fraction_along_leg": 0.3132,
+"length_km": 0.241
+},
+{
+"from": "CHI",
+"to": "RN",
+"kind": "tunnel",
+"fraction_along_leg": 0.333,
+"length_km": 1.061
+},
+{
+"from": "CHI",
+"to": "RN",
+"kind": "bridge",
+"fraction_along_leg": 0.3601,
+"length_km": 0.464
+},
+{
+"from": "CHI",
+"to": "RN",
+"kind": "tunnel",
+"fraction_along_leg": 0.3933,
+"length_km": 0.672
+},
+{
+"from": "CHI",
+"to": "RN",
+"kind": "tunnel",
+"fraction_along_leg": 0.4062,
+"length_km": 1.972
+},
+{
+"from": "CHI",
+"to": "RN",
+"kind": "tunnel",
+"fraction_along_leg": 0.5277,
+"length_km": 0.561
+},
+{
+"from": "CHI",
+"to": "RN",
+"kind": "tunnel",
+"fraction_along_leg": 0.5361,
+"length_km": 0.367
+},
+{
+"from": "CHI",
+"to": "RN",
+"kind": "tunnel",
+"fraction_along_leg": 0.5817,
+"length_km": 1.24
+},
+{
+"from": "CHI",
+"to": "RN",
+"kind": "tunnel",
+"fraction_along_leg": 0.6508,
+"length_km": 1.303
+},
+{
+"from": "CHI",
+"to": "RN",
+"kind": "bridge",
+"fraction_along_leg": 0.6762,
+"length_km": 0.305
+},
+{
+"from": "CHI",
+"to": "RN",
+"kind": "tunnel",
+"fraction_along_leg": 0.686,
+"length_km": 1.57
+},
+{
+"from": "CHI",
+"to": "RN",
+"kind": "tunnel",
+"fraction_along_leg": 0.7109,
+"length_km": 1.616
+},
+{
+"from": "CHI",
+"to": "RN",
+"kind": "tunnel",
+"fraction_along_leg": 0.7249,
+"length_km": 0.913
+},
+{
+"from": "CHI",
+"to": "RN",
+"kind": "tunnel",
+"fraction_along_leg": 0.7477,
+"length_km": 0.604
+},
+{
+"from": "CHI",
+"to": "RN",
+"kind": "tunnel",
+"fraction_along_leg": 0.7553,
+"length_km": 0.253
+},
+{
+"from": "CHI",
+"to": "RN",
+"kind": "tunnel",
+"fraction_along_leg": 0.7661,
+"length_km": 0.68
+},
+{
+"from": "CHI",
+"to": "RN",
+"kind": "tunnel",
+"fraction_along_leg": 0.7762,
+"length_km": 0.9
+},
+{
+"from": "CHI",
+"to": "RN",
+"kind": "tunnel",
+"fraction_along_leg": 0.7975,
+"length_km": 0.939
+},
+{
+"from": "CHI",
+"to": "RN",
+"kind": "tunnel",
+"fraction_along_leg": 0.8074,
+"length_km": 6.079
+},
+{
+"from": "CHI",
+"to": "RN",
+"kind": "tunnel",
+"fraction_along_leg": 0.8794,
+"length_km": 0.939
+},
+{
+"from": "CHI",
+"to": "RN",
+"kind": "tunnel",
+"fraction_along_leg": 0.8871,
+"length_km": 0.412
+},
+{
+"from": "CHI",
+"to": "RN",
+"kind": "bridge",
+"fraction_along_leg": 0.9165,
+"length_km": 0.278
+},
+{
+"from": "CHI",
+"to": "RN",
+"kind": "tunnel",
+"fraction_along_leg": 0.9249,
+"length_km": 0.618
+},
+{
+"from": "CHI",
+"to": "RN",
+"kind": "tunnel",
+"fraction_along_leg": 0.9414,
+"length_km": 0.622
+},
+{
+"from": "KYN",
+"to": "PUNE",
+"kind": "bridge",
+"fraction_along_leg": 0.1325,
+"length_km": 0.105
+},
+{
+"from": "KYN",
+"to": "PUNE",
+"kind": "tunnel",
+"fraction_along_leg": 0.3837,
+"length_km": 0.24
+},
+{
+"from": "KYN",
+"to": "PUNE",
+"kind": "tunnel",
+"fraction_along_leg": 0.3898,
+"length_km": 0.186
+},
+{
+"from": "KYN",
+"to": "PUNE",
+"kind": "tunnel",
+"fraction_along_leg": 0.3927,
+"length_km": 0.53
+},
+{
+"from": "KYN",
+"to": "PUNE",
+"kind": "tunnel",
+"fraction_along_leg": 0.397,
+"length_km": 0.433
+},
+{
+"from": "KYN",
+"to": "PUNE",
+"kind": "bridge",
+"fraction_along_leg": 0.3965,
+"length_km": 0.175
+},
+{
+"from": "KYN",
+"to": "PUNE",
+"kind": "tunnel",
+"fraction_along_leg": 0.3977,
+"length_km": 0.264
+},
+{
+"from": "KYN",
+"to": "PUNE",
+"kind": "bridge",
+"fraction_along_leg": 0.3998,
+"length_km": 0.129
+},
+{
+"from": "KYN",
+"to": "PUNE",
+"kind": "tunnel",
+"fraction_along_leg": 0.4008,
+"length_km": 0.403
+},
+{
+"from": "KYN",
+"to": "PUNE",
+"kind": "bridge",
+"fraction_along_leg": 0.4039,
+"length_km": 0.153
+},
+{
+"from": "KYN",
+"to": "PUNE",
+"kind": "tunnel",
+"fraction_along_leg": 0.4059,
+"length_km": 0.189
+},
+{
+"from": "KYN",
+"to": "PUNE",
+"kind": "tunnel",
+"fraction_along_leg": 0.4437,
+"length_km": 0.339
+},
+{
+"from": "KYN",
+"to": "PUNE",
+"kind": "tunnel",
+"fraction_along_leg": 0.4485,
+"length_km": 0.25
+},
+{
+"from": "KYN",
+"to": "PUNE",
+"kind": "tunnel",
+"fraction_along_leg": 0.4515,
+"length_km": 0.204
+},
+{
+"from": "KYN",
+"to": "PUNE",
+"kind": "tunnel",
+"fraction_along_leg": 0.4598,
+"length_km": 1.277
+},
+{
+"from": "KYN",
+"to": "PUNE",
+"kind": "tunnel",
+"fraction_along_leg": 0.4688,
+"length_km": 0.258
+},
+{
+"from": "KYN",
+"to": "PUNE",
+"kind": "tunnel",
+"fraction_along_leg": 0.5141,
+"length_km": 0.152
+},
+{
+"from": "KYN",
+"to": "PUNE",
+"kind": "bridge",
+"fraction_along_leg": 0.9432,
+"length_km": 0.246
+},
+{
+"from": "KLK",
+"to": "SML",
+"kind": "tunnel",
+"fraction_along_leg": 0.1432,
+"length_km": 0.706
+},
+{
+"from": "KLK",
+"to": "SML",
+"kind": "tunnel",
+"fraction_along_leg": 0.2861,
+"length_km": 0.178
+},
+{
+"from": "KLK",
+"to": "SML",
+"kind": "tunnel",
+"fraction_along_leg": 0.3626,
+"length_km": 0.214
+},
+{
+"from": "KLK",
+"to": "SML",
+"kind": "tunnel",
+"fraction_along_leg": 0.3976,
+"length_km": 0.207
+},
+{
+"from": "KLK",
+"to": "SML",
+"kind": "tunnel",
+"fraction_along_leg": 0.4797,
+"length_km": 0.227
+},
+{
+"from": "KLK",
+"to": "SML",
+"kind": "tunnel",
+"fraction_along_leg": 0.5358,
+"length_km": 0.335
+},
+{
+"from": "KLK",
+"to": "SML",
+"kind": "tunnel",
+"fraction_along_leg": 0.5449,
+"length_km": 0.425
+},
+{
+"from": "KLK",
+"to": "SML",
+"kind": "tunnel",
+"fraction_along_leg": 0.6019,
+"length_km": 0.155
+},
+{
+"from": "KLK",
+"to": "SML",
+"kind": "tunnel",
+"fraction_along_leg": 0.707,
+"length_km": 0.193
+},
+{
+"from": "KLK",
+"to": "SML",
+"kind": "tunnel",
+"fraction_along_leg": 0.8687,
+"length_km": 0.176
+},
+{
+"from": "KLK",
+"to": "SML",
+"kind": "tunnel",
+"fraction_along_leg": 0.9402,
+"length_km": 0.298
+},
+{
+"from": "PUU",
+"to": "SCT",
+"kind": "tunnel",
+"fraction_along_leg": 0.2893,
+"length_km": 0.328
+},
+{
+"from": "PUU",
+"to": "SCT",
+"kind": "tunnel",
+"fraction_along_leg": 0.479,
+"length_km": 0.278
+},
+{
+"from": "PUU",
+"to": "SCT",
+"kind": "tunnel",
+"fraction_along_leg": 0.7359,
+"length_km": 1.017
+},
+{
+"from": "MYD",
+"to": "NHLG",
+"kind": "tunnel",
+"fraction_along_leg": 0.4375,
+"length_km": 0.375
+},
+{
+"from": "MYD",
+"to": "NHLG",
+"kind": "bridge",
+"fraction_along_leg": 0.4713,
+"length_km": 0.25
+},
+{
+"from": "MYD",
+"to": "NHLG",
+"kind": "tunnel",
+"fraction_along_leg": 0.4762,
+"length_km": 0.5
+},
+{
+"from": "MYD",
+"to": "NHLG",
+"kind": "tunnel",
+"fraction_along_leg": 0.7384,
+"length_km": 0.312
+},
+{
+"from": "MYD",
+"to": "NHLG",
+"kind": "bridge",
+"fraction_along_leg": 0.7789,
+"length_km": 0.25
+},
+{
+"from": "MYD",
+"to": "NHLG",
+"kind": "tunnel",
+"fraction_along_leg": 0.8086,
+"length_km": 0.25
+},
+{
+"from": "MYD",
+"to": "NHLG",
+"kind": "tunnel",
+"fraction_along_leg": 0.8587,
+"length_km": 1.688
+},
+{
+"from": "MYD",
+"to": "NHLG",
+"kind": "tunnel",
+"fraction_along_leg": 0.9122,
+"length_km": 0.25
+},
+{
+"from": "MYD",
+"to": "NHLG",
+"kind": "tunnel",
+"fraction_along_leg": 0.9305,
+"length_km": 0.188
+},
+{
+"from": "NHLG",
+"to": "BPB",
+"kind": "tunnel",
+"fraction_along_leg": 0.0381,
+"length_km": 3.438
+},
+{
+"from": "NHLG",
+"to": "BPB",
+"kind": "tunnel",
+"fraction_along_leg": 0.0674,
+"length_km": 0.312
+},
+{
+"from": "NHLG",
+"to": "BPB",
+"kind": "tunnel",
+"fraction_along_leg": 0.1159,
+"length_km": 0.791
+},
+{
+"from": "NHLG",
+"to": "BPB",
+"kind": "bridge",
+"fraction_along_leg": 0.1449,
+"length_km": 0.25
+},
+{
+"from": "NHLG",
+"to": "BPB",
+"kind": "bridge",
+"fraction_along_leg": 0.1496,
+"length_km": 0.232
+},
+{
+"from": "NHLG",
+"to": "BPB",
+"kind": "bridge",
+"fraction_along_leg": 0.1739,
+"length_km": 0.261
+},
+{
+"from": "NHLG",
+"to": "BPB",
+"kind": "bridge",
+"fraction_along_leg": 0.1831,
+"length_km": 0.307
+},
+{
+"from": "NHLG",
+"to": "BPB",
+"kind": "tunnel",
+"fraction_along_leg": 0.191,
+"length_km": 0.685
+},
+{
+"from": "NHLG",
+"to": "BPB",
+"kind": "bridge",
+"fraction_along_leg": 0.2068,
+"length_km": 0.296
+},
+{
+"from": "NHLG",
+"to": "BPB",
+"kind": "tunnel",
+"fraction_along_leg": 0.2528,
+"length_km": 0.887
+},
+{
+"from": "NHLG",
+"to": "BPB",
+"kind": "tunnel",
+"fraction_along_leg": 0.3082,
+"length_km": 0.485
+},
+{
+"from": "NHLG",
+"to": "BPB",
+"kind": "bridge",
+"fraction_along_leg": 0.3875,
+"length_km": 0.276
+},
+{
+"from": "NHLG",
+"to": "BPB",
+"kind": "bridge",
+"fraction_along_leg": 0.4257,
+"length_km": 0.237
+},
+{
+"from": "NHLG",
+"to": "BPB",
+"kind": "tunnel",
+"fraction_along_leg": 0.4374,
+"length_km": 0.592
+},
+{
+"from": "NHLG",
+"to": "BPB",
+"kind": "tunnel",
+"fraction_along_leg": 0.4946,
+"length_km": 0.459
+},
+{
+"from": "NHLG",
+"to": "BPB",
+"kind": "tunnel",
+"fraction_along_leg": 0.5465,
+"length_km": 0.576
+},
+{
+"from": "NHLG",
+"to": "BPB",
+"kind": "bridge",
+"fraction_along_leg": 0.607,
+"length_km": 0.489
+},
+{
+"from": "NHLG",
+"to": "BPB",
+"kind": "tunnel",
+"fraction_along_leg": 0.6565,
+"length_km": 0.193
+},
+{
+"from": "NHLG",
+"to": "BPB",
+"kind": "bridge",
+"fraction_along_leg": 0.9545,
+"length_km": 0.47
+}
+]
