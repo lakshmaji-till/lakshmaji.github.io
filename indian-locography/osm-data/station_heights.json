@@ -1,0 +1,1082 @@
+[
+{
+"station": "ABS",
+"rail_height_m": 186.0
+},
+{
+"station": "ADI",
+"rail_height_m": 52.0
+},
+{
+"station": "AGC",
+"rail_height_m": 167.0
+},
+{
+"station": "AHO",
+"rail_height_m": 428.0
+},
+{
+"station": "AJJ",
+"rail_height_m": 85.0
+},
+{
+"station": "AK",
+"rail_height_m": 279.0
+},
+{
+"station": "AKP",
+"rail_height_m": 31.0
+},
+{
+"station": "ANV",
+"rail_height_m": 12.0
+},
+{
+"station": "ASN",
+"rail_height_m": 106.0
+},
+{
+"station": "ASR",
+"rail_height_m": 230.0
+},
+{
+"station": "ATU",
+"rail_height_m": 227.0
+},
+{
+"station": "BAHL",
+"rail_height_m": 1706.0
+},
+{
+"station": "BAY",
+"rail_height_m": 450.0
+},
+{
+"station": "BBS",
+"rail_height_m": 33.0
+},
+{
+"station": "BEAS",
+"rail_height_m": 233.0
+},
+{
+"station": "BHRL",
+"rail_height_m": 320.0
+},
+{
+"station": "BKN",
+"rail_height_m": 235.0
+},
+{
+"station": "BNC",
+"rail_height_m": 920.0
+},
+{
+"station": "BNSP",
+"rail_height_m": 243.0
+},
+{
+"station": "BPB",
+"rail_height_m": 20.0
+},
+{
+"station": "BPGJ",
+"rail_height_m": 56.0
+},
+{
+"station": "BPL",
+"rail_height_m": 497.6
+},
+{
+"station": "BRAG",
+"rail_height_m": 28.0
+},
+{
+"station": "BRC",
+"rail_height_m": 36.0
+},
+{
+"station": "BRML",
+"rail_height_m": 1577.0
+},
+{
+"station": "BSB",
+"rail_height_m": 77.0
+},
+{
+"station": "BSGS",
+"rail_height_m": 211.9
+},
+{
+"station": "BSL",
+"rail_height_m": 205.0
+},
+{
+"station": "BSP",
+"rail_height_m": 292.0
+},
+{
+"station": "BTE",
+"rail_height_m": 174.0
+},
+{
+"station": "BTI",
+"rail_height_m": 207.0
+},
+{
+"station": "BTJL",
+"rail_height_m": 21.0
+},
+{
+"station": "BTT",
+"rail_height_m": 77.0
+},
+{
+"station": "BVRM",
+"rail_height_m": 11.0
+},
+{
+"station": "BWT",
+"rail_height_m": 810.8
+},
+{
+"station": "BZA",
+"rail_height_m": 19.0
+},
+{
+"station": "CAPE",
+"rail_height_m": 30.0
+},
+{
+"station": "CBE",
+"rail_height_m": 411.0
+},
+{
+"station": "CCT",
+"rail_height_m": 5.0
+},
+{
+"station": "CDG",
+"rail_height_m": 331.0
+},
+{
+"station": "CGL",
+"rail_height_m": 3.0
+},
+{
+"station": "CHI",
+"rail_height_m": 11.0
+},
+{
+"station": "CNB",
+"rail_height_m": 127.0
+},
+{
+"station": "CNI",
+"rail_height_m": 182.0
+},
+{
+"station": "CPK",
+"rail_height_m": 65.0
+},
+{
+"station": "CTA",
+"rail_height_m": 731.6
+},
+{
+"station": "CTC",
+"rail_height_m": 28.0
+},
+{
+"station": "CUPJ",
+"rail_height_m": 2.0
+},
+{
+"station": "CUR",
+"rail_height_m": 289.2
+},
+{
+"station": "DBG",
+"rail_height_m": 49.0
+},
+{
+"station": "DBRG",
+"rail_height_m": 108.0
+},
+{
+"station": "DD",
+"rail_height_m": 515.0
+},
+{
+"station": "DDN",
+"rail_height_m": 637.0
+},
+{
+"station": "DDNI",
+"rail_height_m": 59.0
+},
+{
+"station": "DDU",
+"rail_height_m": 79.0
+},
+{
+"station": "DG",
+"rail_height_m": 280.0
+},
+{
+"station": "DHNE",
+"rail_height_m": 424.0
+},
+{
+"station": "DJ",
+"rail_height_m": 2073.0
+},
+{
+"station": "DKJ",
+"rail_height_m": 152.0
+},
+{
+"station": "DMM",
+"rail_height_m": 357.0
+},
+{
+"station": "DMV",
+"rail_height_m": 190.0
+},
+{
+"station": "DSB",
+"rail_height_m": 216.0
+},
+{
+"station": "DSY",
+"rail_height_m": 0.1
+},
+{
+"station": "DWK",
+"rail_height_m": 7.0
+},
+{
+"station": "ED",
+"rail_height_m": 171.0
+},
+{
+"station": "EE",
+"rail_height_m": 13.0
+},
+{
+"station": "ERS",
+"rail_height_m": 1.0
+},
+{
+"station": "ET",
+"rail_height_m": 329.0
+},
+{
+"station": "FBG",
+"rail_height_m": 65.0
+},
+{
+"station": "FKG",
+"rail_height_m": 100.0
+},
+{
+"station": "FL",
+"rail_height_m": 386.0
+},
+{
+"station": "FZR",
+"rail_height_m": 199.0
+},
+{
+"station": "GDR",
+"rail_height_m": 19.0
+},
+{
+"station": "GDV",
+"rail_height_m": 10.0
+},
+{
+"station": "GHY",
+"rail_height_m": 59.0
+},
+{
+"station": "GID",
+"rail_height_m": 269.9
+},
+{
+"station": "GKP",
+"rail_height_m": 84.0
+},
+{
+"station": "GMH",
+"rail_height_m": 165.0
+},
+{
+"station": "GNT",
+"rail_height_m": 32.0
+},
+{
+"station": "GOY",
+"rail_height_m": 126.0
+},
+{
+"station": "GPZ",
+"rail_height_m": 83.0
+},
+{
+"station": "GTL",
+"rail_height_m": 451.0
+},
+{
+"station": "GWL",
+"rail_height_m": 212.0
+},
+{
+"station": "GY",
+"rail_height_m": 365.0
+},
+{
+"station": "HAS",
+"rail_height_m": 949.3
+},
+{
+"station": "HG",
+"rail_height_m": 467.0
+},
+{
+"station": "HMY",
+"rail_height_m": 105.0
+},
+{
+"station": "HNL",
+"rail_height_m": 466.0
+},
+{
+"station": "HSR",
+"rail_height_m": 212.0
+},
+{
+"station": "HTZ",
+"rail_height_m": 50.0
+},
+{
+"station": "HW",
+"rail_height_m": 314.0
+},
+{
+"station": "HWH",
+"rail_height_m": 12.0
+},
+{
+"station": "IDH",
+"rail_height_m": 165.0
+},
+{
+"station": "INDB",
+"rail_height_m": 550.0
+},
+{
+"station": "JAM",
+"rail_height_m": 8.0
+},
+{
+"station": "JAT",
+"rail_height_m": 344.0
+},
+{
+"station": "JBP",
+"rail_height_m": 411.0
+},
+{
+"station": "JDNX",
+"rail_height_m": 1184.0
+},
+{
+"station": "JL",
+"rail_height_m": 209.0
+},
+{
+"station": "JRC",
+"rail_height_m": 236.0
+},
+{
+"station": "JRU",
+"rail_height_m": 668.0
+},
+{
+"station": "JSG",
+"rail_height_m": 231.0
+},
+{
+"station": "JTJ",
+"rail_height_m": 400.0
+},
+{
+"station": "JU",
+"rail_height_m": 241.0
+},
+{
+"station": "JUC",
+"rail_height_m": 237.0
+},
+{
+"station": "KAWR",
+"rail_height_m": 11.0
+},
+{
+"station": "KCC",
+"rail_height_m": 21.0
+},
+{
+"station": "KDP",
+"rail_height_m": 143.9
+},
+{
+"station": "KGP",
+"rail_height_m": 39.0
+},
+{
+"station": "KHT",
+"rail_height_m": 70.0
+},
+{
+"station": "KID",
+"rail_height_m": 123.0
+},
+{
+"station": "KIGL",
+"rail_height_m": 762.0
+},
+{
+"station": "KKDI",
+"rail_height_m": 87.0
+},
+{
+"station": "KLBG",
+"rail_height_m": 454.0
+},
+{
+"station": "KLK",
+"rail_height_m": 656.0
+},
+{
+"station": "KLU",
+"rail_height_m": 311.2
+},
+{
+"station": "KLYT",
+"rail_height_m": 215.0
+},
+{
+"station": "KMBL",
+"rail_height_m": 44.8
+},
+{
+"station": "KMC",
+"rail_height_m": 536.0
+},
+{
+"station": "KMT",
+"rail_height_m": 118.0
+},
+{
+"station": "KPD",
+"rail_height_m": 215.0
+},
+{
+"station": "KRNR",
+"rail_height_m": 785.4
+},
+{
+"station": "KRNT",
+"rail_height_m": 294.0
+},
+{
+"station": "KRR",
+"rail_height_m": 120.0
+},
+{
+"station": "KSN",
+"rail_height_m": 350.6
+},
+{
+"station": "KTE",
+"rail_height_m": 381.0
+},
+{
+"station": "KTES",
+"rail_height_m": 395.0
+},
+{
+"station": "KUR",
+"rail_height_m": 16.0
+},
+{
+"station": "KURJ",
+"rail_height_m": 226.0
+},
+{
+"station": "KYJ",
+"rail_height_m": 9.0
+},
+{
+"station": "KYN",
+"rail_height_m": 9.0
+},
+{
+"station": "KYQ",
+"rail_height_m": 56.0
+},
+{
+"station": "KZJ",
+"rail_height_m": 286.0
+},
+{
+"station": "LAR",
+"rail_height_m": 369.0
+},
+{
+"station": "LBH",
+"rail_height_m": 120.0
+},
+{
+"station": "LDH",
+"rail_height_m": 257.0
+},
+{
+"station": "LGH",
+"rail_height_m": 228.0
+},
+{
+"station": "LJN",
+"rail_height_m": 121.0
+},
+{
+"station": "LKO",
+"rail_height_m": 124.0
+},
+{
+"station": "LKS",
+"rail_height_m": 193.0
+},
+{
+"station": "LMNR",
+"rail_height_m": 542.0
+},
+{
+"station": "LRJ",
+"rail_height_m": 257.0
+},
+{
+"station": "LTT",
+"rail_height_m": 6.0
+},
+{
+"station": "MAE",
+"rail_height_m": 804.0
+},
+{
+"station": "MAJN",
+"rail_height_m": 9.0
+},
+{
+"station": "MAO",
+"rail_height_m": 9.0
+},
+{
+"station": "MAS",
+"rail_height_m": 3.0
+},
+{
+"station": "MBA",
+"rail_height_m": 208.0
+},
+{
+"station": "MBNR",
+"rail_height_m": 509.0
+},
+{
+"station": "MCTM",
+"rail_height_m": 660.0
+},
+{
+"station": "MDU",
+"rail_height_m": 140.2
+},
+{
+"station": "MJ",
+"rail_height_m": 269.0
+},
+{
+"station": "MJN",
+"rail_height_m": 108.0
+},
+{
+"station": "MJO",
+"rail_height_m": 12.0
+},
+{
+"station": "MNM",
+"rail_height_m": 69.5
+},
+{
+"station": "MRK",
+"rail_height_m": 160.0
+},
+{
+"station": "MTJ",
+"rail_height_m": 177.0
+},
+{
+"station": "MTM",
+"rail_height_m": 7.0
+},
+{
+"station": "MTMI",
+"rail_height_m": 71.0
+},
+{
+"station": "MURI",
+"rail_height_m": 251.0
+},
+{
+"station": "MYD",
+"rail_height_m": 151.4
+},
+{
+"station": "MYS",
+"rail_height_m": 759.0
+},
+{
+"station": "NBQ",
+"rail_height_m": 60.0
+},
+{
+"station": "NCJ",
+"rail_height_m": 11.0
+},
+{
+"station": "NDD",
+"rail_height_m": 12.0
+},
+{
+"station": "NDKD",
+"rail_height_m": 97.2
+},
+{
+"station": "NDL",
+"rail_height_m": 211.0
+},
+{
+"station": "NDLS",
+"rail_height_m": 214.0
+},
+{
+"station": "NED",
+"rail_height_m": 362.0
+},
+{
+"station": "NGP",
+"rail_height_m": 309.0
+},
+{
+"station": "NHLG",
+"rail_height_m": 437.0
+},
+{
+"station": "NJP",
+"rail_height_m": 114.0
+},
+{
+"station": "NLDA",
+"rail_height_m": 226.0
+},
+{
+"station": "NLR",
+"rail_height_m": 18.0
+},
+{
+"station": "NRLN",
+"rail_height_m": 39.0
+},
+{
+"station": "NS",
+"rail_height_m": 8.0
+},
+{
+"station": "NZB",
+"rail_height_m": 383.0
+},
+{
+"station": "NZM",
+"rail_height_m": 207.0
+},
+{
+"station": "OGL",
+"rail_height_m": 8.0
+},
+{
+"station": "ONR",
+"rail_height_m": 1711.0
+},
+{
+"station": "PAK",
+"rail_height_m": 370.6
+},
+{
+"station": "PAU",
+"rail_height_m": 382.0
+},
+{
+"station": "PBN",
+"rail_height_m": 412.0
+},
+{
+"station": "PGDP",
+"rail_height_m": 428.6
+},
+{
+"station": "PGT",
+"rail_height_m": 78.0
+},
+{
+"station": "PKD",
+"rail_height_m": 547.0
+},
+{
+"station": "PLCJ",
+"rail_height_m": 254.0
+},
+{
+"station": "PNBE",
+"rail_height_m": 57.0
+},
+{
+"station": "PNU",
+"rail_height_m": 231.0
+},
+{
+"station": "POY",
+"rail_height_m": 280.0
+},
+{
+"station": "PRR",
+"rail_height_m": 234.0
+},
+{
+"station": "PTJ",
+"rail_height_m": 397.0
+},
+{
+"station": "PTK",
+"rail_height_m": 330.0
+},
+{
+"station": "PUNE",
+"rail_height_m": 560.0
+},
+{
+"station": "PURI",
+"rail_height_m": 5.0
+},
+{
+"station": "PUU",
+"rail_height_m": 39.0
+},
+{
+"station": "PWS",
+"rail_height_m": 53.0
+},
+{
+"station": "QG",
+"rail_height_m": 1722.0
+},
+{
+"station": "QLN",
+"rail_height_m": 11.0
+},
+{
+"station": "R",
+"rail_height_m": 315.0
+},
+{
+"station": "RDG",
+"rail_height_m": 559.9
+},
+{
+"station": "RJT",
+"rail_height_m": 119.0
+},
+{
+"station": "RJY",
+"rail_height_m": 14.0
+},
+{
+"station": "RMM",
+"rail_height_m": 3.1
+},
+{
+"station": "RN",
+"rail_height_m": 125.0
+},
+{
+"station": "RNC",
+"rail_height_m": 629.0
+},
+{
+"station": "RNY",
+"rail_height_m": 58.0
+},
+{
+"station": "ROHA",
+"rail_height_m": 7.0
+},
+{
+"station": "ROK",
+"rail_height_m": 219.0
+},
+{
+"station": "RPAN",
+"rail_height_m": 94.0
+},
+{
+"station": "RTGH",
+"rail_height_m": 314.0
+},
+{
+"station": "RTM",
+"rail_height_m": 494.0
+},
+{
+"station": "RU",
+"rail_height_m": 110.0
+},
+{
+"station": "RWL",
+"rail_height_m": 354.1
+},
+{
+"station": "SA",
+"rail_height_m": 280.0
+},
+{
+"station": "SBC",
+"rail_height_m": 897.0
+},
+{
+"station": "SBHR",
+"rail_height_m": 114.0
+},
+{
+"station": "SC",
+"rail_height_m": 536.0
+},
+{
+"station": "SCE",
+"rail_height_m": 62.0
+},
+{
+"station": "SCL",
+"rail_height_m": 22.0
+},
+{
+"station": "SCT",
+"rail_height_m": 177.0
+},
+{
+"station": "SDLP",
+"rail_height_m": 235.0
+},
+{
+"station": "SGDN",
+"rail_height_m": 1232.0
+},
+{
+"station": "SGNR",
+"rail_height_m": 176.0
+},
+{
+"station": "SGUJ",
+"rail_height_m": 119.0
+},
+{
+"station": "SINA",
+"rail_height_m": 1592.0
+},
+{
+"station": "SLGR",
+"rail_height_m": 103.0
+},
+{
+"station": "SLO",
+"rail_height_m": 17.0
+},
+{
+"station": "SML",
+"rail_height_m": 2076.0
+},
+{
+"station": "SMQL",
+"rail_height_m": 243.0
+},
+{
+"station": "SMVB",
+"rail_height_m": 910.0
+},
+{
+"station": "SOG",
+"rail_height_m": 171.0
+},
+{
+"station": "SPJ",
+"rail_height_m": 47.0
+},
+{
+"station": "SRE",
+"rail_height_m": 275.0
+},
+{
+"station": "SRR",
+"rail_height_m": 26.6
+},
+{
+"station": "SUR",
+"rail_height_m": 455.0
+},
+{
+"station": "SVDK",
+"rail_height_m": 814.0
+},
+{
+"station": "SWV",
+"rail_height_m": 40.0
+},
+{
+"station": "SYM",
+"rail_height_m": 81.0
+},
+{
+"station": "TATA",
+"rail_height_m": 159.0
+},
+{
+"station": "TBM",
+"rail_height_m": 10.0
+},
+{
+"station": "TEL",
+"rail_height_m": 11.0
+},
+{
+"station": "TEN",
+"rail_height_m": 38.0
+},
+{
+"station": "TKG",
+"rail_height_m": 73.0
+},
+{
+"station": "TKMG",
+"rail_height_m": 349.0
+},
+{
+"station": "TPJ",
+"rail_height_m": 86.0
+},
+{
+"station": "TPTY",
+"rail_height_m": 163.0
+},
+{
+"station": "TSI",
+"rail_height_m": 158.0
+},
+{
+"station": "TSK",
+"rail_height_m": 125.0
+},
+{
+"station": "TUNI",
+"rail_height_m": 25.0
+},
+{
+"station": "TVC",
+"rail_height_m": 7.0
+},
+{
+"station": "TVR",
+"rail_height_m": 10.0
+},
+{
+"station": "UAM",
+"rail_height_m": 2203.0
+},
+{
+"station": "UBL",
+"rail_height_m": 627.0
+},
+{
+"station": "UD",
+"rail_height_m": 16.0
+},
+{
+"station": "UDN",
+"rail_height_m": 49.0
+},
+{
+"station": "UMB",
+"rail_height_m": 273.0
+},
+{
+"station": "VGLJ",
+"rail_height_m": 258.0
+},
+{
+"station": "VM",
+"rail_height_m": 43.0
+},
+{
+"station": "VNUP",
+"rail_height_m": 95.7
+},
+{
+"station": "VPRT",
+"rail_height_m": 63.6
+},
+{
+"station": "VPT",
+"rail_height_m": 107.6
+},
+{
+"station": "VRI",
+"rail_height_m": 43.0
+},
+{
+"station": "VSKP",
+"rail_height_m": 6.0
+},
+{
+"station": "VZM",
+"rail_height_m": 58.0
+},
+{
+"station": "WADI",
+"rail_height_m": 428.0
+},
+{
+"station": "WL",
+"rail_height_m": 271.0
+},
+{
+"station": "WR",
+"rail_height_m": 247.0
+},
+{
+"station": "YNK",
+"rail_height_m": 906.0
+},
+{
+"station": "YNRK",
+"rail_height_m": 386.0
+}
+]
