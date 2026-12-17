@@ -29,10 +29,12 @@ These files are also licensed under the ODbL 1.0. Exported on 2026-12-17.
 
 Station codes are Indian Railways' station codes. Coordinates are WGS 84 longitude, latitude.
 
-## Other sources the game uses (not under the ODbL)
-- Track alignments and station data: [India Rail Info](https://indiarailinfo.com/), used with its permission.
+## Other sources the game uses
+These are separate sources, used alongside the OpenStreetMap data. They are not part of the files above, and this page does not
+license them; each stays under its own terms.
+- Track alignments and station data: [India Rail Info](https://indiarailinfo.com/), used with its permission (not open data).
 - Elevation: [Terrain Tiles](https://github.com/tilezen/joerd/blob/master/docs/attribution.md) (SRTM / NASA, GMTED2010 / USGS, ETOPO1 / NOAA) and [OpenTopoData](https://www.opentopodata.org/) (SRTM) - public domain data.
-- Base map tiles: (c) [OpenMapTiles](https://openmaptiles.org/) (CC BY 4.0), data (c) OpenStreetMap contributors.
+- Base map: the [OpenMapTiles](https://openmaptiles.org/) schema (CC BY 4.0); its map data is OpenStreetMap's, under the ODbL as above.
 
 INDIAN LOCOGRAPHY is an independent game. It is not affiliated with, endorsed by or sponsored by Indian Railways, the Ministry
 of Railways, IRCTC or CRIS.
