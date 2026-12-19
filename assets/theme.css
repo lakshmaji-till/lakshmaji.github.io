@@ -1,0 +1,39 @@
+/* Site-wide background, shared by the landing page (/) and the portfolio (/portfolio/).
+   Deep green-black with soft green, violet and purple glows and a faint dot grid.
+   Loaded after the page's own styles so it replaces the old animated olive gradient. */
+html body {
+  animation: none;
+  background-color: #0b140e;
+  background-image:
+    radial-gradient(55% 45% at 10% 0%, rgba(125, 205, 125, .20), transparent 70%),
+    radial-gradient(45% 45% at 100% 25%, rgba(100, 103, 238, .20), transparent 70%),
+    radial-gradient(50% 50% at 60% 110%, rgba(168, 85, 247, .14), transparent 70%),
+    radial-gradient(rgba(255, 255, 255, .06) 1px, transparent 1px);
+  background-size: auto, auto, auto, 22px 22px;
+  background-attachment: fixed;
+}
+
+/* Text and icons that were tuned for the old mid-green background. */
+.summary-caption { color: #b9d3bd; font-size: 1.1rem; }
+/* Social icons are dark glyph tiles; a light chip behind them keeps them visible on the dark page. */
+.socials a, .external_link_group a {
+  display: inline-block; background: #eef7ee; border-radius: 10px; padding: 4px; line-height: 0;
+  transition: transform .15s ease, background .15s ease;
+}
+.socials a:hover, .external_link_group a:hover { background: #fff; transform: translateY(-2px); }
+
+/* Section headings (Monoton) and inline highlights: purple instead of the old pink. */
+#education h3, #experience h3, #opensource h3, #projects h3, .about-me-title, .techinical-skills > h2 {
+  background: linear-gradient(90deg, #a855f7, #e9d5ff, #a855f7);
+  background-size: 300%;
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+.highlighter { color: #9333ea; }
+
+/* Second GitHub icon is the work account: label it */
+.external_link_group a.work, .social a.work { position: relative; }
+.external_link_group a.work::after, .social a.work::after {
+  content: "work"; position: absolute; left: 50%; bottom: -14px; transform: translateX(-50%);
+  font: 600 10px/1 system-ui, sans-serif; color: #e9d5ff; letter-spacing: .04em;
+}

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Apps · Lakshmaji</title>
+    <meta name="description" content="Games and apps made by Lakshmaji: Yaali's Island Quest, Indian Locography and yv." />
+    <link rel="canonical" href="https://lakshmaji.github.io/apps/" />
+    <meta property="og:title" content="Apps · Lakshmaji" />
+    <meta property="og:description" content="Games and apps made by Lakshmaji." />
+    <meta property="og:image" content="https://lakshmaji.github.io/yaali/screenshots/meadow-isles.jpg" />
+    <link rel="icon" href="../assets/images/ananth.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../assets/apps.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="/">Home</a>
+        <a href="/apps/" aria-current="page">Apps</a>
+        <a href="/portfolio/">Portfolio</a>
+      </nav>
+      <a class="name" href="/">Lakshmaji</a>
+      <div class="social">
+        <a href="https://github.com/lakshmaji" target="_blank" rel="noopener" aria-label="GitHub"><img src="../assets/icons/github.png" alt="" /></a>
+        <a href="https://github.com/lakshmaji-till" target="_blank" rel="noopener" aria-label="GitHub (work account)" title="GitHub (work account)" class="work"><img src="../assets/icons/github.png" alt="" /></a>
+        <a href="https://in.linkedin.com/in/lakshmajee" target="_blank" rel="noopener" aria-label="LinkedIn"><img src="../assets/icons/linkedin.png" alt="" /></a>
+      </div>
+    </header>
+
+    <section class="intro">
+      <h1>I make games and apps on the side, mostly for Android and the desktop.</h1>
+      <p>Two more are on the way.</p>
+    </section>
+
+    <main class="gallery">
+      <a class="item" href="../yaali/">
+        <img src="../yaali/screenshots/meadow-isles.jpg" alt="Yaali's Island Quest: a meadow island" />
+        <div class="overlay">
+          <span class="meta">Game · Android</span>
+          <h2>Yaali's Island Quest</h2>
+          <p>A cozy 3D island adventure across 21 lands.</p>
+        </div>
+      </a>
+
+      <a class="item" href="../indian-locography/">
+        <img style="object-position: 30% 75%" src="../indian-locography/screenshots/pamban-bridge.jpg" alt="Indian Locography: a train on the Pamban bridge" />
+        <div class="overlay">
+          <span class="meta">Game · Android</span>
+          <h2>Indian Locography</h2>
+          <p>Drive Indian locomotives across a railway network built on India's geography.</p>
+        </div>
+      </a>
+
+      <a class="item" href="https://lakshmaji.github.io/yv/" target="_blank" rel="noopener">
+        <img src="../assets/images/apps/yv.jpg" alt="yv: a project's shell commands, each with a Run button" />
+        <div class="overlay">
+          <span class="meta">Desktop · macOS, Windows, Linux</span>
+          <h2>yv</h2>
+          <p>A playbook for your shell commands. Click to run, share with your team.</p>
+        </div>
+      </a>
+
+      <div class="item wip">
+        <div class="overlay">
+          <span class="meta">Game</span>
+          <h2>A new game</h2>
+          <span class="badge">In progress</span>
+        </div>
+      </div>
+
+      <div class="item wip">
+        <div class="overlay">
+          <span class="meta">Social · Community</span>
+          <h2>A community app</h2>
+          <span class="badge">In progress</span>
+        </div>
+      </div>
+      <a class="item note" href="/portfolio/#opensource">
+        <div class="overlay">
+          <span class="meta">Open source</span>
+          <h2>Libraries &amp; tools</h2>
+          <p>ESC/POS printing, React + Rails, DynamoDB and more.</p>
+        </div>
+      </a>
+    </main>
+
+    <footer>More about my work on the <a href="/portfolio/">portfolio</a>.</footer>
+
+    <script>
+      // A different soft tint on each visit.
+      var tints = ["#e9ddff", "#d4eee0", "#ffe2c7", "#dbe7ff", "#ffdbe6"];
+      document.documentElement.style.setProperty("--accent", tints[Math.floor(Math.random() * tints.length)]);
+    </script>
+  </body>
+</html>

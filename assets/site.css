@@ -1,0 +1,76 @@
+/* Shared styles for the landing page and the app pages (yaali/, indian-locography/). */
+:root {
+  --text: #222;
+  --muted: #666;
+  --border: #ddd;
+  --surface: #fff;
+  --bg: #f7f7f5;
+  --accent: #2e7d32;
+  --radius: 8px;
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px;
+  font-family: var(--font);
+  line-height: 1.6;
+  color: var(--text);
+}
+h1 { font-size: 1.7em; }
+h2 { font-size: 1.2em; margin-top: 1.6em; }
+a { color: var(--accent); }
+
+.home-link { display: inline-block; margin-bottom: 8px; font-size: 0.9em; color: var(--muted); text-decoration: none; }
+.home-link:hover { color: var(--text); }
+
+.play {
+  display: inline-block;
+  padding: 10px 20px;
+  background: var(--accent);
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 8px; }
+.shots img { width: 100%; border-radius: 6px; }
+
+table { border-collapse: collapse; width: 100%; }
+td, th { border: 1px solid #ccc; padding: .4rem .6rem; text-align: left; vertical-align: top; }
+
+footer { margin-top: 3em; font-size: 0.9em; color: var(--muted); }
+
+/* Landing page */
+.landing { max-width: 960px; background: var(--bg); min-height: 100vh; box-sizing: border-box; }
+.hero { display: flex; align-items: center; gap: 24px; padding: 48px 0 32px; }
+.hero img.avatar { width: 112px; height: 112px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
+.hero h1 { font-size: 2.2em; margin: 0; line-height: 1.2; }
+.hero .tagline { margin: 8px 0 12px; color: var(--muted); font-size: 1.1em; }
+.socials { display: flex; gap: 12px; padding: 0; margin: 0; list-style: none; }
+.socials img { width: 28px; height: 28px; display: block; }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.card {
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  color: inherit;
+  text-decoration: none;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.card:hover, .card:focus-visible { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0, 0, 0, .08); }
+.card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+.card .body { padding: 16px; }
+.card h2 { margin: 0 0 4px; font-size: 1.15em; }
+.card p { margin: 0; color: var(--muted); font-size: .95em; }
+.card .kicker { font-size: .75em; text-transform: uppercase; letter-spacing: .08em; color: var(--accent); margin-bottom: 4px; }
+
+@media (max-width: 560px) {
+  .hero { flex-direction: column; text-align: center; padding-top: 24px; }
+  .socials { justify-content: center; }
+}
