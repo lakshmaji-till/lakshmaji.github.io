@@ -19,7 +19,7 @@ See [LICENSE.md](LICENSE.md).
 | `bridge_roads.geojson` | 59 |
 | `river_water.geojson` | 329 |
 | `hill_paths.geojson` | 19 |
-| `ghat_features.json` | 256 |
+| `ghat_features.json` | 255 |
 | `station_heights.json` | 270 |
 
 ## What each file holds

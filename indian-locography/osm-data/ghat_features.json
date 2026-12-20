@@ -1494,13 +1494,6 @@
 "from": "KYN",
 "to": "PUNE",
 "kind": "bridge",
-"fraction_along_leg": 0.8699,
-"length_km": 4.605
-},
-{
-"from": "KYN",
-"to": "PUNE",
-"kind": "bridge",
 "fraction_along_leg": 0.9423,
 "length_km": 0.247
 },
